@@ -19,3 +19,22 @@ UI → ViewModel → Repository → Retrofit → REST API
 - **Retrofit**: menjalankan permintaan HTTP.
 
 ## Network State
+sealed interface KarakterUiState {
+    Loading
+    Success(daftar)
+    Error(pesan)
+}
+Tombol Coba Lagi memanggil `muat()` di ViewModel, sehingga state kembali ke Loading.
+
+## Cara Menjalankan
+1. Clone repository ini.
+2. Buka di Android Studio dan tunggu Gradle Sync selesai.
+3. Pastikan HP atau emulator punya koneksi internet, lalu klik Run.
+
+## Screenshot
+### Loading
+![Loading](loading.jpg)
+### Success
+![Success](success.jpg)
+### Error
+![Error](error.jpg)
